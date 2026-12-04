@@ -5,6 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/Tiny Walnut Games/GameJam/CheckmateExpress/Scenes/CheckmateExpressFrontEnd.unity
+    guid: efadad7c05dd56e4f91e3cf30dad2783
   - enabled: 0
     path: Assets/Marketing/Marketing_1.unity
     guid: 058ae0a19679f9240afecf1fe94ef6e9
