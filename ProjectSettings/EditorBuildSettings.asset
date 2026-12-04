@@ -5,8 +5,19 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 0
+    path: Assets/Marketing/Marketing_1.unity
+    guid: 058ae0a19679f9240afecf1fe94ef6e9
+  - enabled: 0
+    path: Assets/Marketing/Marketing_CableCar_Trailer.unity
+    guid: 5c8af1c7981feee48a45ba66aa4de96c
+  - enabled: 0
+    path: Assets/Marketing/Marketing_Subway_Trailer.unity
+    guid: 58175dac13d215b478eafd3fc150c6bd
+  - enabled: 0
+    path: Assets/ThirdParty/WSM Game Studio/Train Controller_v3/Demo/Demo_SplineBasedTrain.unity
+    guid: 2e328fe4e6a53fb4283d5adfbc9c76f6
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    path: Assets/ThirdParty/WSM Game Studio/Train Controller_v3/Demo/LongRailroad_SplineBasedTrain.unity
+    guid: dbb793d9658030b478507b3d8243beb6
+  m_configObjects: {}

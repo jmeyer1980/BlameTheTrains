@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 53
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eea48d13226cb948be8bb71936d95cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: TinyWalnutGames.ImportScheduler.Editor::TinyWalnutGames.ImportScheduler.Editor.ImportSchedulerState
+  queuedPackagePaths: []
+  interactiveImport: 0
+  isRunning: 0
+  importInProgress: 0
+  currentPackagePath: 
+  lastStatus: Imported C:\Users\jerio\AppData\Roaming\Unity\Asset Store-5.x\WSM Game
+    Studio\Complete ProjectsSystems\Train Controller Railroad System ULTIMATE COLLECTION.
