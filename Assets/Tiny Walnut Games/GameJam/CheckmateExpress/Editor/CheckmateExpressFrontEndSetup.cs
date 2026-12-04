@@ -22,6 +22,11 @@ public static class CheckmateExpressFrontEndSetup
         }
 
         EnsureFolder("Assets/Tiny Walnut Games/GameJam/CheckmateExpress", "Scenes");
+        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+        {
+            return;
+        }
+
         Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         GameObject root = new GameObject("CheckmateExpressFrontEnd");
         CheckmateExpressFrontEnd frontEnd = root.AddComponent<CheckmateExpressFrontEnd>();
@@ -43,6 +48,11 @@ public static class CheckmateExpressFrontEndSetup
         if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) == null)
         {
             Debug.LogError("Checkmate Express front-end scene does not exist yet.");
+            return;
+        }
+
+        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+        {
             return;
         }
 

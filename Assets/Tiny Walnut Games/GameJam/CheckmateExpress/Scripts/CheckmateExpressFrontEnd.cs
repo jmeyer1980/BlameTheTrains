@@ -138,7 +138,7 @@ public sealed class CheckmateExpressFrontEnd : MonoBehaviour
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1600f, 900f);
         scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
-        scaler.matchWidthOrHeight = 0.45f;
+        scaler.matchWidthOrHeight = 1f;
 
         CreateBackground(canvasObject.transform);
         BuildMenuScreen(canvasObject.transform);
@@ -444,6 +444,7 @@ public sealed class CheckmateExpressFrontEnd : MonoBehaviour
         inputModule.rightClick = CreateActionReference(uiMap, "RightClick");
         inputModule.middleClick = CreateActionReference(uiMap, "MiddleClick");
         inputModule.scrollWheel = CreateActionReference(uiMap, "ScrollWheel");
+        inputModule.deselectOnBackgroundClick = false;
         inputModule.enabled = true;
         cancelAction = inputModule.cancel.action;
     }
