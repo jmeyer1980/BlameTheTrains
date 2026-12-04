@@ -1,0 +1,1 @@
+PLEASE SEE Assets\Tiny Walnut Games\GameJam\CheckmateExpress\Checkmate Express - Game Jam GDD.md FOR PERTANENT INFORMATION REGARDING WHAT BELONGS HERE.
