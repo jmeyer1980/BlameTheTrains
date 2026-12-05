@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43a5740e780ce3840b39df961bbc7f4a, type: 3}
+  m_Name: Level8_RoyalTimetable
+  m_EditorClassIdentifier: Assembly-CSharp::LevelScriptableObject
+  boardSize: 6
+  trains: []
+  lesson: Everything combined - switches now cost a move, master all tile types
+  goal: Navigate through complex track layout with move-costing switches to reach
+    checkmate
+  moveLimit: 30
